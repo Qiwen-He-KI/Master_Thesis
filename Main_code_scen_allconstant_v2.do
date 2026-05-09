@@ -3,7 +3,7 @@
 // Author....: Qiwen He
 // Date......: 2026/02/12
 // Updated...: "date" by "whom"
-// Purpose...: The code to run the simulation for several times with everything constant (scenario_allconstant)
+// Purpose...: The code to generate data and do LLE and YLL calculation (baseline scenario)
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
