@@ -3,7 +3,7 @@
 // Author....: Qiwen He
 // Date......: 2026/03/02
 // Updated...: "date" by "whom"
-// Purpose...: The code to run the simulation for several times (scenario_2_v2)
+// Purpose...: The code to generate data and do LLE and YLL calculation (scenario 3)
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
