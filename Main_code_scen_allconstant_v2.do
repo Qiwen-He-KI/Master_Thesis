@@ -12,10 +12,11 @@
 // -- Main program ----------------------------------------------------
 
 clear
-global datadir "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_1000"
-global datas "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_1000\scenario_allconstant_1933_2018_v2"
-global dodir   "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Code"
-global results "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\results_scenario_allconstant_v2_1000.dta"
+// Set directions
+global datadir "Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_1000"
+global datas "Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_1000\scenario_allconstant_1933_2018_v2"
+global dodir   "Qiwen_Thesis\Code"
+global results "Qiwen_Thesis\Data\results_scenario_allconstant_v2_1000.dta"
 
 // (1) Define parameters 
 local obs       1800
