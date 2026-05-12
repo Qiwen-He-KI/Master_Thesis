@@ -1,9 +1,9 @@
-// Filename..: Simulation_scen_allconstant_v2
+// Filename..: Simulation_scen_withyear_v2
 // Study.....: Master's Thesis
 // Author....: Qiwen He
 // Date......: 2026/02/20
 // Updated...: "date" by "whom"
-// Purpose...: Simulate the cancer registry data with everything the same
+// Purpose...: Simulate the data for scenario 4
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
