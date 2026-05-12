@@ -31,3 +31,5 @@ The life table data are stored in the following files:
 
 - `life_table_combined.dta`: the combined life table dataset, which contains expected remaining life years (`_ex`).
 - `life_table_only2016.dta`: derived from `life_table_combined.dta` by retaining only the records for calendar year 2016.
+
+The original Swedish mortality data can also be downloaded from the Human Mortality Database: https://www.mortality.org/Country/Country?cntr=SWE
