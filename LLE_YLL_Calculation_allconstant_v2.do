@@ -3,7 +3,7 @@
 // Author....: Qiwen He
 // Date......: 2026/02/20
 // Updated...: "date" by "whom"
-// Purpose...: Calculate LLE and YLL for all scenarios except for the scenario 4
+// Purpose...: Calculate LLE and YLL for all scenarios except for scenario 4
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
