@@ -32,7 +32,7 @@ ttest LLE == YLL
 // (3) Box plots 
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_allconstant_v2, replace)
 
 // (4) Linear relationship 
@@ -44,8 +44,8 @@ test (YLL = 1)
 twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_allconstant_v2, replace)
 
 // (5) Correlation 
@@ -68,7 +68,7 @@ ttest LLE == YLL
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
 	legend(off) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_0_v2, replace)
 
 // (4) Linear relationship 
@@ -81,8 +81,8 @@ twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
 	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_0_v2, replace)
 
 // (5) Correlation 
@@ -104,7 +104,7 @@ ttest LLE == YLL
 // (3) Box plots 
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
 	legend(off) ///
     name(boxplot_scenario_1_v2, replace)
 
@@ -117,8 +117,9 @@ test (YLL = 1)
 twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+	legend(off) ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
 	legend(off) ///
     name(scatterfit_1_v2, replace)
 
@@ -142,7 +143,7 @@ ttest LLE == YLL
 graph box LLE YLL, ///
     yscale(range(65000 80000)) ///
 	legend(off) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_2_v2, replace)
 
 // (4) Linear relationship 
@@ -155,8 +156,8 @@ twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
 	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_2_v2, replace)
 
 // (5) Correlation 
@@ -179,7 +180,7 @@ ttest LLE == YLL
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
 	legend(off) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_withyear_v2, replace)
 
 // (4) Linear relationship 
@@ -192,8 +193,8 @@ twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
 	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_withyear_v2, replace)
 
 // (5) Correlation 
@@ -216,7 +217,7 @@ ttest LLE == YLL
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
 	legend(off) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_3a_v2, replace)
 
 // (4) Linear relationship 
@@ -229,8 +230,8 @@ twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
 	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_3a_v2, replace)
 
 // (5) Correlation 
@@ -253,7 +254,7 @@ ttest LLE == YLL
 graph box LLE YLL, ///
     yscale(range(35000 55000)) ///
 	legend(off) ///
-    ytitle("Years") ///
+    ytitle("Years", size(huge)) ///
     name(boxplot_scenario_3b_v2, replace)
 
 // (4) Linear relationship 
@@ -266,8 +267,8 @@ twoway ///
     (scatter LLE YLL, msize(0.2)) ///
     (lfit LLE YLL), ///
 	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
+    xtitle("YLL", size(huge)) ///
+    ytitle("LLE", size(huge)) ///
     name(scatterfit_3b_v2, replace)
 	
 // (5) Correlation 
