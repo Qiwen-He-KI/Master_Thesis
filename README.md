@@ -8,3 +8,7 @@ The files `Main_code_scen_*.do` are the main Stata scripts for each simulation s
 ## Monte Carlo Error Assessment and Selection of `n_sim`
 
 This section describes the scripts used to assess Monte Carlo error and determine an appropriate number of simulation repetitions (`n_sim`). The file `True_value_allconstant_v2.do` is used to estimate the reference values of LLE and YLL from a very large simulated dataset. Because the dataset is sufficiently large, these estimates are treated as approximate true values for comparison. The file `Bias_analysis_allconstant_v2.do` is then used to calculate the estimated bias and Monte Carlo error across different values of `n_sim`. It also produces plots to visualize how the bias and Monte Carlo error change as the number of simulation repetitions increases. These results are used to guide the choice of an appropriate `n_sim` for the main simulation study.
+
+## Comparison of LLE and YLL
+
+The file `Comparison.do` is used to compare the estimates of LLE and YLL. This script performs paired t-tests to assess differences between the two measures, creates box plots to visualize their distributions, and conducts linear regression analyses to examine the relationship between LLE and YLL. These analyses provide an overall comparison of the two methods across the simulation results.
