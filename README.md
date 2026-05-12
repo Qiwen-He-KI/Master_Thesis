@@ -1,5 +1,8 @@
 # Master_Thesis
-Comparison of Loss in Life Expectancy (LLE) and Years of Life Lost (YLL): A Monte Carlo Simulation Study
+Title: Comparison of Loss in Life Expectancy (LLE) and Years of Life Lost (YLL): A Monte Carlo Simulation Study
+Author: Qiwen He, Master's Student in Biostatistics and Data Science, Department of Medical Epidemiology and Biostatistics, Karolinska Institutet
+Main Supervisor: Elisavet Syriopoulou, Assistant Professor, Department of Medical Epidemiology and Biostatistics, Karolinska Institutet
+Co-supervisor: Therese Andersson, Senior Lecturer, Department of Medical Epidemiology and Biostatistics, Karolinska Institutet
 
 ## Simulation and Estimation of LLE and YLL
 
