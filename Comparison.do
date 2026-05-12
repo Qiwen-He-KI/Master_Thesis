@@ -163,42 +163,6 @@ twoway ///
 corr LLE YLL
 spearman LLE YLL
 
-/// -------------------------- (4) Comparison Scenario 3 v2 ---------------------------- ///
-
-// (1) Load data 
-use "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\results_scenario_3_v2.dta", clear
-
-* Inspect variables
-describe LLE YLL
-summarize LLE YLL
-
-// (2) Paired t-test (Each row corresponds to one simulation)
-ttest LLE == YLL
-
-// (3) Box plots 
-graph box LLE YLL, ///
-    ytitle("Years") ///
-	legend(off) ///
-    name(boxplot_scenario_3_v2, replace)
-
-// (4) Linear relationship 
-reg LLE YLL
-
-test (_cons = 0)
-test (YLL = 1)
-
-twoway ///
-    (scatter LLE YLL, msize(0.2)) ///
-    (lfit LLE YLL), ///
-	legend(off) ///
-    xtitle("YLL") ///
-    ytitle("LLE") ///
-    name(scatterfit_3_v2, replace)
-
-// (5) Correlation 
-corr LLE YLL
-spearman LLE YLL
-
 /// -------------------------- (5) Comparison Scenario 4 v2 ---------------------------- ///
 
 // (1) Load data 
