@@ -3,7 +3,7 @@
 // Author....: Qiwen He
 // Date......: 2026/02/21
 // Updated...: "date" by "whom"
-// Purpose...: The code to run the simulation for several times
+// Purpose...: The code to acquire the true value for estimates of LLE and YLL under baseline scenario
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
@@ -12,10 +12,10 @@
 // -- Main program ----------------------------------------------------
 
 clear
-global datadir "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_t"
-global datas "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_t\scenario_allconstant_1933_2018_v2_t"
-global dodir   "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Code"
-global results "P:\SweCan\Site_specific\Qiwen_YLL\Qiwen_Thesis\Data\results_scenario_allconstant_v2_t.dta"
+global datadir "Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_t"
+global datas "Qiwen_Thesis\Data\Simulated_Data\scenario_allconstant_v2_t\scenario_allconstant_1933_2018_v2_t"
+global dodir   "Qiwen_Thesis\Code"
+global results "Qiwen_Thesis\Data\results_scenario_allconstant_v2_t.dta"
 
 // (1) Define parameters 
 local obs       120000
