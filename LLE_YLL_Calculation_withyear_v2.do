@@ -1,9 +1,9 @@
-// Filename..: LLE_YLL_Calculation_allconstant_v2
+// Filename..: LLE_YLL_Calculation_withyear_v2
 // Study.....: Master's Thesis
 // Author....: Qiwen He
 // Date......: 2026/02/20
 // Updated...: "date" by "whom"
-// Purpose...: Calculate LLE and YLL for all scenarios except for 5a and 5b
+// Purpose...: Calculate LLE and YLL for the scenario 4
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
