@@ -3,7 +3,7 @@
 // Author....: Qiwen He
 // Date......: 2026/02/20
 // Updated...: "date" by "whom"
-// Purpose...: Calculate LLE and YLL based on simulated the cancer registry data under all constant scenario
+// Purpose...: Calculate LLE and YLL for all scenarios except for 5a and 5b
 // Note......:
 // --------------------------------------------------------------------// Data used...:
 // Data created:
@@ -13,7 +13,7 @@
 
 args simfile
 
-// (1) Calculte the LLE
+// (1) Calculate the LLE
 
 preserve
 
