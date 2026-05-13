@@ -61,9 +61,9 @@ forvalues i = 1/`=_N' {
 
 gen mc_error_lle = cumsd_LLE / sqrt(rep)
 twoway line mc_error_lle rep, ///
-    ytitle("Monte Carlo SE") ///
-    xtitle("Number of repetitions, n_sim") ///
-    title("MC error convergence (LLE)") ///
+    ytitle("Monte Carlo SE", size(large)) ///
+    xtitle("Number of repetitions, n_sim", size(large)) ///
+    title("MC error convergence (LLE)", size(large)) ///
 	name(mcerror_allconstantv2_lle, replace)
 	
 gen cummean_YLL = .
@@ -84,9 +84,9 @@ forvalues i = 1/`=_N' {
 
 gen mc_error = cumsd_YLL / sqrt(rep)
 twoway line mc_error rep, ///
-    ytitle("Monte Carlo SE") ///
-    xtitle("Number of repetitions, n_sim") ///
-    title("MC error convergence (YLL)") ///
+    ytitle("Monte Carlo SE", size(large)) ///
+    xtitle("Number of repetitions, n_sim", size(large)) ///
+    title("MC error convergence (YLL)", size(large)) ///
 	name(mcerror_allconstantv2_yll, replace)
 
 
